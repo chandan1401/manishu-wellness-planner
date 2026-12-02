@@ -1,0 +1,10 @@
+{
+  "name": "Manishu Wellness Planner",
+  "short_name": "Manishu",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff9fb",
+  "theme_color": "#f8e8ef",
+  "description": "Your personal daily wellness companion",
+  "icons": [{"src":"/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

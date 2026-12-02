@@ -1,0 +1,16 @@
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated output
+node_modules/
+dist/
+
+# Vercel project metadata
+.vercel/
+
+# TypeScript incremental build cache
+*.tsbuildinfo
+
+.vercel
